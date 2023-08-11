@@ -1,4 +1,10 @@
-# About Configuration Files
+# How To Build The ISO Image
+1. Edit configuration files.
+2. Execute ```sudo ./build.sh```
+3. There are points where the input is required in the middle, and the necessary value is input by the keyboard.
+4. An ISO image is created in the "out" directory.
+
+# Configuration File List
 ## profiledef.sh
 Config file such as the ISO file name.
 
@@ -8,23 +14,14 @@ Config file such as the ISO file name.
 * DEBIAN_VERSION<br>Debian's version codename. Tested version is bookworm only. 
 * MIRROR_URL<br>Repository mirror URL.
 
-## packages.amd64
-List of deb packages to install.
-
 ## sources.list
 List of package repository list. When adding external repositories, such as when operating your own repository, add the GPG keys in "trusted.gpg.d".
 
 ## trusted.gpg.d
 Directory in which to place the dearmored GPG keys described above.
 
-## grub.cfg
-ISO bootloader configuration file.
-
-## dirootfs
-Files to add to ISO.
-
-## dirootfs/root/customise_dirootfs.d
-A directory containing the ISO's file system configuration scripts.
+## packages.amd64
+List of deb packages to install.
 
 ## flatpak_packages.amd64 (create as needed)
 List of Flatpak packages to install. Only installation from Flathub is supported (but not yet because the Flatpak package installation itself is not tested) 
@@ -32,4 +29,21 @@ List of Flatpak packages to install. Only installation from Flathub is supported
 ## purge_packages.amd64 (create as needed)
 List of packages to remove. Sometimes unwanted packages are installed (e.g. if you try to install LXQt, it somehow comes with Xfce and even GNOME), so it is better to have this list in order to remove such unnecessary packages after installation.
 
-# Building The ISO
+## grub/grub.cfg
+ISO bootloader configuration file.
+
+## dirootfs/
+Files to add to ISO.
+
+### etc/hostname
+Host name in live environment.
+
+### root/customise_dirootfs.d/ (create as needed)
+A directory containing the ISO's file system configuration scripts.
+
+### root/preinstall.sh (create as needed)
+Script that runs before installing deb packages.
+
+### root/postinstall.sh (create as needed)
+Script that runs after installing deb packages.
+

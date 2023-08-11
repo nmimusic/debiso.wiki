@@ -41,9 +41,9 @@ Host name in live environment.
 ### root/customise_dirootfs.d/ (create as needed)
 A directory containing the ISO's file system configuration scripts.
 
-### root/preinstall.sh (create as needed)
+#### preinstall.sh (create as needed)
 Script that runs before installing deb packages.
 
-### root/postinstall.sh (create as needed)
+#### postinstall.sh (create as needed)
 Script that runs after installing deb packages.
 

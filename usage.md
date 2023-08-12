@@ -33,7 +33,7 @@ List of packages to remove. Sometimes unwanted packages are installed (e.g. if y
 ISO bootloader configuration file.
 
 ## dirootfs/
-Files to add to ISO. For example, dconf, auto login settings, etc...
+Files to add to ISO. For example, dconf, auto login settings, and desktop themes.
 
 ### etc/hostname
 Host name in live environment.

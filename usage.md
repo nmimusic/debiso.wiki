@@ -34,7 +34,7 @@ List of deb packages to remove. Sometimes unwanted packages are installed (e.g. 
 ISO bootloader configuration file.
 
 ## dirootfs/
-Files to add to ISO. For example, dconf, auto login settings, and desktop themes.
+Files to add to filesystem on live environment. For example, dconf, auto login settings, and desktop themes.
 
 ### etc/hostname
 Host name in live environment.

@@ -24,7 +24,7 @@ Directory in which to place the dearmored GPG keys described above.
 List of deb packages to install.
 
 ## flatpak_packages.amd64 (create as needed)
-List of Flatpak packages to install. Only installation from Flathub is supported (but not yet because the Flatpak package installation itself is not tested) 
+List of Flatpak packages to install. Only installation from Flathub is supported.
 
 ## purge_packages.amd64 (create as needed)
 List of packages to remove. Sometimes unwanted packages are installed (e.g. if you try to install LXQt, it somehow comes with Xfce and even GNOME), so it is better to have this list in order to remove such unnecessary packages after installation.
@@ -33,7 +33,7 @@ List of packages to remove. Sometimes unwanted packages are installed (e.g. if y
 ISO bootloader configuration file.
 
 ## dirootfs/
-Files to add to ISO.
+Files to add to ISO. For example, dconf, auto login settings, etc...
 
 ### etc/hostname
 Host name in live environment.

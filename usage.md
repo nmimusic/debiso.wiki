@@ -9,7 +9,8 @@
 Config file such as the ISO file name.
 
 ### List of variables
-* DISTRO_NAME<br>Distro's name. Uppercase alphabets aren't recommended.
+* DISTRO_NAME<br>Distro's name.
+* DISTRO_UNAME<br>Distro's unix-name. It consists of a lowercase letter, a number from 0 to 9, and a hyphen or underscore.
 * DISTRO_VERSION<br>Distro's version.
 * DEBIAN_VERSION<br>Debian's version codename. Tested version is bookworm only. 
 * MIRROR_URL<br>Repository mirror URL.

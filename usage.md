@@ -28,7 +28,7 @@ List of deb packages to install.
 List of Flatpak packages to install. Only installation from Flathub is supported.
 
 ## purge_packages.amd64 (create as needed)
-List of packages to remove. Sometimes unwanted packages are installed (e.g. if you try to install LXQt, it somehow comes with Xfce and even GNOME), so it is better to have this list in order to remove such unnecessary packages after installation.
+List of deb packages to remove. Sometimes unwanted packages are installed (e.g. if you try to install LXQt, it somehow comes with Xfce and even GNOME), so it is better to have this list in order to remove such unnecessary packages after installation.
 
 ## grub/grub.cfg
 ISO bootloader configuration file.

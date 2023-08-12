@@ -37,7 +37,7 @@ ISO bootloader configuration file.
 Files to add to filesystem on live environment. For example, dconf, auto login settings, and desktop themes.
 
 ### etc/hostname
-Host name in live environment.
+A file that records the hostname of the live environment.
 
 ### root/customise_dirootfs.d/ (create as needed)
 A directory containing the ISO's file system configuration scripts.

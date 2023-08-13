@@ -4,11 +4,11 @@
 3. 入力を求められる箇所があるので適切な値をキーボードで入力する
 4. ISOイメージが「out」ディレクトリ内にできあがる
 
-# Configuration File List
+# 設定ファイル一覧
 ## profiledef.sh
 ISOファイル名などの設定ファイル
 
-### List of variables
+### 変数一覧
 * DISTRO_NAME<br>ディストロ名。
 * DISTRO_UNAME<br>ディストロのUNIX名。小文字アルファベット、0から9までの数字、ハイフンあるいはアンダーバーから構成される。
 * DISTRO_VERSION<br>ディストロのバージョン。

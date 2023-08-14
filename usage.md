@@ -1,6 +1,6 @@
 # How To Build The ISO Image
-1. Edit configuration files.
-2. Execute ```sudo ./build.sh```
+1. Edit configuration files in profile directory.
+2. Execute ```sudo ./mkdebiso <profile directory>```
 3. There are points where the input is required in the middle, and the necessary value is input by the keyboard.
 4. An ISO image is created in the "out" directory.
 

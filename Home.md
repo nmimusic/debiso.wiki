@@ -1,3 +1,3 @@
-Welcome to the debiso wiki!
+Welcome to the UbuISO wiki!
 
 * [Usage](usage)

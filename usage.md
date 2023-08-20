@@ -14,6 +14,7 @@ Config file such as the ISO file name.
 * DISTRO_VERSION<br>Distro's version.
 * DEBIAN_VERSION<br>Debian's version codename. Tested version is bookworm only. 
 * MIRROR_URL<br>Repository mirror URL.
+* ARCH<br>Architecture. Only amd64 is supported.
 
 ## sources.list
 List of package repository list. When adding external repositories, such as when operating your own repository, add the GPG keys in "trusted.gpg.d".

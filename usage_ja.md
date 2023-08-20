@@ -14,6 +14,7 @@ ISOファイル名などの設定ファイル。
 * DISTRO_VERSION<br>ディストロのバージョン。
 * DEBIAN_VERSION<br>Debianのバージョンコードネーム。現時点ではBookwormのみ検証済み。
 * MIRROR_URL<br>リポジトリミラーのURL。
+* ARCH<br>アーキテクチャ。amd64のみサポート。
 
 ## sources.list
 パッケージリポジトリの一覧。自前のリポジトリを運用する場合などで外部リポジトリを追加する場合は、「trusted.gpg.d」内にGPG鍵を追加する事。

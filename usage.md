@@ -7,8 +7,15 @@
 # Configuration Files
 ```
 prof_dir/
-├── calamares-config.d
+├── calamares-config.d/
+│   ├──branding/
+│   ├──modules/
+│   └──settings.conf
 ├── dirootfs/
+│   └──root/
+│      └──customise_dirootfs.d/
+│         ├──preinstall.sh
+│         └──postinstall.sh
 ├── grub/
 ├── sources.list.d/
 ├── trusted.gpg.d/
@@ -31,7 +38,7 @@ Config file such as the ISO file name.
 * MIRROR_URL<br>Repository mirror URL.
 * ARCH<br>Architecture. Only amd64 is supported.
 
-## calamares-configs.d (create as needed)
+## calamares-configs.d/ (create as needed)
 Directory to put Calamares settings in.
 
 ## dirootfs/

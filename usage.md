@@ -7,7 +7,7 @@
 # Configuration Files
 ```
 profile directory/
-├── calamares-config.d/
+├── calamares_config.d/
 │   ├──branding/
 │   ├──modules/
 │   └──settings.conf

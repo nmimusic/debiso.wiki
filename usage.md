@@ -70,4 +70,3 @@ Script that runs before installing deb packages.
 
 ## dirootfs/root/customise_dirootfs.d/postinstall.sh (create as needed)
 Script that runs after installing deb packages.
-

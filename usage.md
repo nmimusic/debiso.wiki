@@ -39,7 +39,7 @@ Config file such as the ISO file name.
 * ARCH<br>Architecture. Only amd64 is supported.
 
 ## calamares-configs.d/ (create as needed)
-Directory to put Calamares settings in.
+If you don't install the Calamares config files from the deb package, put the configuration file in this directory.
 
 ## dirootfs/
 Files to add to filesystem on live environment. For example, dconf, auto login settings, and desktop themes.

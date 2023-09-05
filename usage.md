@@ -47,11 +47,11 @@ Files to add to filesystem on live environment. For example, dconf, auto login s
 ## sources.list.d/ (create as needed)
 Directory in which to place the package repository lists. When adding external repositories, such as when operating your own repository, add the GPG keys in "trusted.gpg.d".
 
-## trusted.gpg.d/ (create as needed)
-Directory in which to place the dearmored GPG keys described above.
-
 ## sources.list
 List of package repositories. When adding external repositories, such as when operating your own repository, add the GPG keys in "trusted.gpg.d".
+
+## trusted.gpg.d/ (create as needed)
+Directory in which to place the dearmored GPG keys described above.
 
 ## packages.arch
 List of deb packages to install.

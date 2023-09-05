@@ -38,7 +38,7 @@ Config file such as the ISO file name.
 * MIRROR_URL<br>Repository mirror URL.
 * ARCH<br>Architecture. Only amd64 is supported.
 
-## calamares-configs.d/ (create as needed)
+## calamares_configs.d/ (create as needed)
 If you don't install the Calamares config files from the deb package, put the configuration file in this directory.
 
 ## dirootfs/
